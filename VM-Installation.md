@@ -27,8 +27,6 @@ sudo apt-get install vim zsh # optional
 
 ## Ssh connection to the vm
 
-Generate a key on the main machine and copy paste it into ~/.ssh/authorized_keys on the created vm.
-
 First of all generate a key if you don't have already one on the main machine:
 
 `ssh-keygen`
