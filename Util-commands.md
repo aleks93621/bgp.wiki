@@ -6,3 +6,6 @@
 
 ### list docker images
 `docker image list`
+
+### delete all docker images
+`docker rmi -f $(docker images -q)`
