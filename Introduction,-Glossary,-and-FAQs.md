@@ -32,15 +32,11 @@ Stands for Open Systems Interconnection Model.
 
 ##### Layer 3 / Network layer
 
-This OSI layer encompasses the forwarding of network packets through a network (from source to destination).
-
-[Wikipedia page](https://en.wikipedia.org/wiki/Network_layer)
+This OSI layer encompasses the forwarding of network packets through a network (from source to destination). [Wikipedia page](https://en.wikipedia.org/wiki/Network_layer)
 
 ##### Layer 2 / Data Link layer
 
-This protocol is the second level in the OSI model and refers to the protocol layer that transfers data between nodes on a network segment on the physical layer (which is considered level 1 in the OSI model).
-
-[Wikipedia page](https://en.wikipedia.org/wiki/Data_link_layer)
+This protocol is the second level in the OSI model and refers to the protocol layer that transfers data between nodes on a network segment on the physical layer (which is considered level 1 in the OSI model). [Wikipedia page](https://en.wikipedia.org/wiki/Data_link_layer)
 
 In this project, we use VXLAN (see below) to virtualize the level 2 communication between hosts. The hosts think they are communicating directly with layer 2 protocols even though their packets are packaged up and forwarded with layer 3 protocols.
 
